@@ -1,0 +1,48 @@
+## Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+
+## Test results / artifacts
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## Allure
+allure-results/
+allure-report/
+.allure/
+
+## Playwright artifacts
+videos/
+traces/
+playwright-report/
+.playwright/
+
+## Auth state (contains sensitive session cookies — regenerate via MCP session)
+**/auth/*.json
+ms-cookies.json
+
+## Node + MCP scratch
+node_modules/
+package-lock.json
+.playwright-mcp/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## OS
+Thumbs.db
+.DS_Store
